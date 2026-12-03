@@ -1,0 +1,10 @@
+# 本仓库内容以文档为主，不要整体忽略 *.md
+# 只忽略本机/凭据类
+.env
+.env.*
+*.local.md
+*.secrets.json
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
